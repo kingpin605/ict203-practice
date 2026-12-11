@@ -1,9 +1,7 @@
-#include<stdio.h>
-
+#include <stdio.h>
+/* my first c program*/
 int main(void)
 {
-    printf("Hi there.\n");
-    printf("\tHow are you?\n");// output statement
-    printf("C:\-Users\-user\-Downloads\-coding\-main.c");
+    printf("Hello, ICT 1202!\n");//this is an output statement
     return 0;
 }
